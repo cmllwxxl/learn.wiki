@@ -9,4 +9,5 @@ h1,h2,h3,h4,h5,h6{font-size:100%;font-weight:400}
 input,select,textarea{font-family:inherit;font-size:inherit;font-weight:inherit}
 
 ###  /* 清除浮动*/
+.clearfix{zoom:1;}
 .clearfix:after{content:'';display:block;height:0;clear:both;visibility:hidden;}
