@@ -1,4 +1,5 @@
-/*样式重置*/
+# /*样式重置*/
+
 html{color:#000;background:#FFF}
 blockquote,body,code,dd,div,dl,dt,fieldset,form,h1,h2,h3,h4,h5,h6,input,legend,li,ol,p,pre,td,textarea,th,ul{margin:0;padding:0}
 table{border-collapse:collapse;border-spacing:0}
@@ -7,5 +8,5 @@ ol,ul{list-style:none}
 h1,h2,h3,h4,h5,h6{font-size:100%;font-weight:400}
 input,select,textarea{font-family:inherit;font-size:inherit;font-weight:inherit}
 
-/* 清除浮动*/
+# /* 清除浮动*/
 .clearfix:after{content:'';display:block;height:0;clear:both;visibility:hidden;}
