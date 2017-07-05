@@ -1,6 +1,6 @@
 ### /*样式重置*/
 
-html{color:#000;background:#FFF}
+html{color:#000;background:#FFF;font-family: "\5FAE\8F6F\96C5\9ED1";}
 blockquote,body,code,dd,div,dl,dt,fieldset,form,h1,h2,h3,h4,h5,h6,input,legend,li,ol,p,pre,td,textarea,th,ul{margin:0;padding:0}
 table{border-collapse:collapse;border-spacing:0}
 fieldset,img{border:0}
