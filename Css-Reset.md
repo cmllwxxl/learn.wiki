@@ -7,7 +7,6 @@ fieldset,img{border:0}
 ol,ul{list-style:none}
 h1,h2,h3,h4,h5,h6{font-size:100%;font-weight:400}
 input,select,textarea{font-family:inherit;font-size:inherit;font-weight:inherit}
-a{text-decoration: none;}
 input{outline: none;}
 img{border: none;}/*清除IE下图片有蓝色边框问题*/
 a {text-decoration: none;color: #3e3e3e}
